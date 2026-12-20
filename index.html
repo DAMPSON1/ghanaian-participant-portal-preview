@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123d36">
+  <meta name="description" content="Participant video submission portal design preview.">
+  <title>Ghanaian Deepfake Research | Participant Portal Preview</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="preview-banner"><span class="pulse"></span><strong>DESIGN PREVIEW</strong><span>This is a demonstration only. Do not enter real personal information or upload participant videos.</span></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Research portal home">
+      <span class="brand-mark">G</span>
+      <span><strong>GHANAIAN FACE RESEARCH</strong><small>Participant video portal</small></span>
+    </a>
+    <div class="secure-label"><span class="lock">▣</span> Private study portal concept</div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div class="eyebrow">RESEARCH PARTICIPATION</div>
+      <h1>Your contribution<br><em>makes a difference.</em></h1>
+      <p>Thank you for considering taking part in this research. This portal concept shows how an eligible participant could review the study information and submit a video.</p>
+      <div class="trust-row"><span>⌁ Clear instructions</span><span>◷ About 5 minutes to complete</span><span>▣ Video submission</span></div>
+    </section>
+
+    <section class="layout">
+      <aside class="study-card">
+        <div class="card-icon">✳</div>
+        <h2>About this study</h2>
+        <p class="muted">Enhancing deepfake detection in Ghana by examining facial diversity and culturally responsive AI evaluation.</p>
+        <div class="rule"></div>
+        <div class="detail"><span class="detail-icon">◷</span><div><strong>What you will do</strong><small>Review the study information and provide one video, if you decide to participate.</small></div></div>
+        <div class="detail"><span class="detail-icon">▤</span><div><strong>Who can participate</strong><small>Adults aged 18 years or older.</small></div></div>
+        <div class="detail"><span class="detail-icon">◉</span><div><strong>Information requested</strong><small>Gender, Akan / Non-Akan category, and a video file.</small></div></div>
+        <div class="notice"><strong>Before you begin</strong><p>The final study information, consent wording, eligibility rules, storage arrangements and withdrawal process must be approved by the university ethics committee before this portal is used for recruitment.</p></div>
+      </aside>
+
+      <section class="form-card" aria-labelledby="form-title">
+        <div class="form-heading">
+          <div><div class="eyebrow">PARTICIPANT FORM</div><h2 id="form-title">Video submission</h2></div>
+          <span class="step-chip">STEP 1 OF 2</span>
+        </div>
+        <div class="progress"><span></span></div>
+        <div class="preview-note">All fields below are sample interface elements. Nothing entered here is sent or saved.</div>
+
+        <form id="demoForm">
+          <fieldset>
+            <legend>01 <span>Eligibility</span></legend>
+            <label class="check-line"><input type="checkbox" id="adult"> <span>I confirm that I am 18 years of age or older.</span></label>
+          </fieldset>
+
+          <fieldset>
+            <legend>02 <span>Participant details</span></legend>
+            <div class="field-grid">
+              <label class="field"><span>Gender</span><select id="gender"><option value="">Select gender</option><option>Female</option><option>Male</option></select></label>
+              <label class="field"><span>Ethnic group</span><select id="ethnicity"><option value="">Select category</option><option>Akan</option><option>Non-Akan</option></select></label>
+            </div>
+            <p class="field-help">No name, date of birth or age-group field is shown in this concept.</p>
+          </fieldset>
+
+          <fieldset>
+            <legend>03 <span>Video file</span></legend>
+            <label class="upload-box" for="videoFile" id="uploadBox">
+              <span class="upload-icon">↑</span>
+              <strong>Choose a video file</strong>
+              <small>MP4, MOV, M4V or WEBM · Sample limit: 500 MB</small>
+              <span class="browse">Browse files</span>
+            </label>
+            <input class="visually-hidden" type="file" id="videoFile" accept="video/mp4,video/quicktime,video/webm,.m4v">
+            <p class="field-help" id="fileStatus">No file selected. File selection is local to this browser preview and will not upload.</p>
+          </fieldset>
+
+          <fieldset>
+            <legend>04 <span>Consent acknowledgement</span></legend>
+            <div class="consent-box">
+              <strong>Study consent information</strong>
+              <p>Approved consent information will appear here. Participants should be able to read the complete consent document before deciding whether to proceed.</p>
+              <label class="check-line"><input type="checkbox" id="consent"> <span>I have read the approved consent information and agree to participate.</span></label>
+              <small class="placeholder">Placeholder wording — not an approved consent form.</small>
+            </div>
+          </fieldset>
+
+          <button class="submit-btn" type="submit">Preview submission <span>→</span></button>
+          <p class="form-foot">This demonstration does not transmit, store or process any information.</p>
+          <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
+        </form>
+      </section>
+    </section>
+
+    <section class="after-submit" id="successPanel" hidden>
+      <div class="success-mark">✓</div>
+      <div class="eyebrow">DEMO COMPLETE</div>
+      <h2>Thank you for reviewing the portal.</h2>
+      <p>This is a simulated confirmation screen. The sample participant reference below is illustrative only and has not been registered.</p>
+      <div class="sample-id"><small>SAMPLE PARTICIPANT REFERENCE</small><strong>P001 · DEMO ONLY</strong></div>
+      <button class="text-button" id="backButton" type="button">← Back to the form</button>
+    </section>
+  </main>
+
+  <footer><span>Ghanaian Deepfake Research</span><span>Portal design preview · Not for real participant submissions</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
