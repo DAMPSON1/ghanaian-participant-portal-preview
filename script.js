@@ -1,5 +1,6 @@
 const consentStage = document.getElementById("consentStage");
 const participantStage = document.getElementById("participantStage");
+const consentConfirmedPanel = document.getElementById("consentConfirmedPanel");
 const declinedPanel = document.getElementById("declinedPanel");
 const consentMessage = document.getElementById("consentMessage");
 const form = document.getElementById("demoForm");
@@ -16,6 +17,12 @@ document.getElementById("printConsent").addEventListener("click", () => {
 document.getElementById("agreeButton").addEventListener("click", () => {
   consentMessage.textContent = "";
   consentStage.hidden = true;
+  consentConfirmedPanel.hidden = false;
+  consentConfirmedPanel.scrollIntoView({ behavior: "smooth", block: "center" });
+});
+
+document.getElementById("continueAfterConsent").addEventListener("click", () => {
+  consentConfirmedPanel.hidden = true;
   participantStage.hidden = false;
   participantStage.scrollIntoView({ behavior: "smooth", block: "start" });
 });
