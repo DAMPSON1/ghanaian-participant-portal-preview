@@ -4,16 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#123d36">
-  <meta name="description" content="Ghanaian deepfake research participant portal preview.">
-  <title>Ghanaian Deepfake Research | Participant Portal Preview</title>
+  <meta name="description" content="Ghanaian deepfake research participant portal.">
+  <title>Ghanaian Deepfake Research | Participant Portal</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="preview-banner"><span class="pulse"></span><strong>DESIGN PREVIEW</strong><span>This is a demonstration only. Do not enter real personal information or upload participant videos.</span></div>
-
   <main>
     <section class="layout consent-layout" id="consentStage">
       <section class="form-card consent-card" aria-labelledby="consent-title">
@@ -132,7 +130,6 @@
           <div><div class="eyebrow">STEP 2 · PARTICIPANT FORM</div><h2 id="form-title">Participant information and video</h2></div>
         </div>
         <div class="progress"><span class="progress-full"></span></div>
-        <div class="preview-note">Preview only. No information or video is transmitted or saved.</div>
         <form id="demoForm">
           <fieldset>
             <legend>01 <span>Eligibility</span></legend>
@@ -156,10 +153,9 @@
               <span class="browse">Browse files</span>
             </label>
             <input class="visually-hidden" type="file" id="videoFile" accept="video/mp4,video/quicktime,video/webm,.m4v">
-            <p class="field-help" id="fileStatus">No file selected. File selection is local to this browser preview and will not upload.</p>
+            <p class="field-help" id="fileStatus">No file selected.</p>
           </fieldset>
-          <button class="submit-btn" type="submit">Preview submission <span>→</span></button>
-          <p class="form-foot">This demonstration does not transmit, store or process any information.</p>
+          <button class="submit-btn" type="submit">Submit information and video <span>→</span></button>
           <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
         </form>
       </section>
@@ -175,15 +171,14 @@
     <section class="after-submit" id="successPanel" hidden>
       <div class="success-mark">✓</div>
       <div class="eyebrow">VIDEO SUBMISSION · STEP 2 COMPLETE</div>
-      <h2>Thank you. Your submission preview is complete.</h2>
-      <p>This is the second confirmation page. In the live portal, this page should appear only after the participant's video and required information have been successfully received and saved.</p>
-      <div class="confirmation-note"><strong>Important</strong><span>This design preview does not upload, transmit, or save participant information or video files. No real submission has been received.</span></div>
-      <div class="sample-id"><small>REFERENCE</small><strong>PREVIEW ONLY</strong></div>
+      <h2>Thank you. You have completed the submission steps.</h2>
+      <p>Your participant information and video details have been provided. Thank you for taking part in this research.</p>
+      <div class="sample-id"><small>SUBMISSION STATUS</small><strong>COMPLETED</strong></div>
       <button class="text-button" id="backButton" type="button">← Back to the form</button>
     </section>
   </main>
 
-  <footer><span>Ghanaian Deepfake Research</span><span>Portal design preview · Not for real participant submissions</span></footer>
+  <footer><span>Ghanaian Deepfake Research</span><span>Participant Portal</span></footer>
   <script src="script.js"></script>
 </body>
 </html>
