@@ -30,12 +30,12 @@ document.getElementById("declineButton").addEventListener("click", () => {
 fileInput.addEventListener("change", () => {
   const file = fileInput.files && fileInput.files[0];
   if (!file) {
-    fileStatus.textContent = "No file selected. File selection is local to this browser preview and will not upload.";
+    fileStatus.textContent = "No file selected.";
     uploadBox.querySelector("strong").textContent = "Choose a video file";
     return;
   }
   const size = (file.size / (1024 * 1024)).toFixed(1);
-  fileStatus.textContent = file.name + " · " + size + " MB · Selected locally only; not uploaded.";
+  fileStatus.textContent = file.name + " · " + size + " MB";
   uploadBox.querySelector("strong").textContent = "Video selected";
 });
 
