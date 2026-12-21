@@ -126,6 +126,16 @@
       </section>
     </section>
 
+    <section class="after-submit confirmation-panel" id="consentConfirmedPanel" hidden>
+      <div class="success-mark">✓</div>
+      <div class="eyebrow">CONSENT CONFIRMED · STEP 1 COMPLETE</div>
+      <h2>Thank you for consenting to participate.</h2>
+      <p>Your decision to participate has been recorded in this design preview. You may now continue to the participant information and video submission section.</p>
+      <div class="confirmation-note"><strong>What happens next?</strong><span>You will be asked to confirm your eligibility, provide the requested participant details, and select your video recording.</span></div>
+      <p class="preview-note">Preview only. This demonstration does not securely record or transmit a real consent decision.</p>
+      <button class="submit-btn" id="continueAfterConsent" type="button">Continue to participant information <span>→</span></button>
+    </section>
+
     <section class="layout participant-layout" id="participantStage" hidden>
       <section class="form-card" aria-labelledby="form-title">
         <div class="form-heading">
@@ -174,10 +184,11 @@
 
     <section class="after-submit" id="successPanel" hidden>
       <div class="success-mark">✓</div>
-      <div class="eyebrow">DEMO COMPLETE</div>
-      <h2>Thank you for reviewing the portal.</h2>
-      <p>This is a simulated confirmation screen. No participant information or video has been submitted or registered.</p>
-      <div class="sample-id"><small>SAMPLE PARTICIPANT REFERENCE</small><strong>DEMO ONLY</strong></div>
+      <div class="eyebrow">VIDEO SUBMISSION · STEP 2 COMPLETE</div>
+      <h2>Thank you. Your submission preview is complete.</h2>
+      <p>This is the second confirmation page. In the live portal, this page should appear only after the participant's video and required information have been successfully received and saved.</p>
+      <div class="confirmation-note"><strong>Important</strong><span>This design preview does not upload, transmit, or save participant information or video files. No real submission has been received.</span></div>
+      <div class="sample-id"><small>REFERENCE</small><strong>PREVIEW ONLY</strong></div>
       <button class="text-button" id="backButton" type="button">← Back to the form</button>
     </section>
   </main>
