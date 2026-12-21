@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#123d36">
-  <meta name="description" content="Participant video submission portal design preview.">
+  <meta name="description" content="Ghanaian deepfake research participant portal preview.">
   <title>Ghanaian Deepfake Research | Participant Portal Preview</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,47 +25,166 @@
     <section class="intro">
       <div class="eyebrow">RESEARCH PARTICIPATION</div>
       <h1>Your contribution<br><em>makes a difference.</em></h1>
-      <p>Thank you for considering taking part in this research. This portal concept shows how an eligible participant could review the study information and submit a video.</p>
-      <div class="trust-row"><span>⌁ Clear instructions</span><span>◷ About 5 minutes to complete</span><span>▣ Video submission</span></div>
+      <p>Thank you for considering taking part in this research. Please read the complete study information before deciding whether to participate.</p>
+      <div class="trust-row"><span>⌁ Clear instructions</span><span>◷ One 5-minute video</span><span>▣ Participant information</span></div>
     </section>
 
-    <section class="layout">
+    <section class="layout consent-layout" id="consentStage">
       <aside class="study-card">
         <div class="card-icon">✳</div>
         <h2>About this study</h2>
-        <p class="muted">Enhancing deepfake detection in Ghana by examining facial diversity and culturally responsive AI evaluation.</p>
+        <p class="muted">Enhancing Deepfake Detection in Ghana: Addressing Facial Diversity for Culturally Responsive AI Models.</p>
         <div class="rule"></div>
-        <div class="detail"><span class="detail-icon">◷</span><div><strong>What you will do</strong><small>Review the study information and provide one video, if you decide to participate.</small></div></div>
-        <div class="detail"><span class="detail-icon">▤</span><div><strong>Who can participate</strong><small>Adults aged 18 years or older.</small></div></div>
-        <div class="detail"><span class="detail-icon">◉</span><div><strong>Information requested</strong><small>Gender, Akan / Non-Akan category, and a video file.</small></div></div>
-        <div class="notice"><strong>Before you begin</strong><p>The final study information, consent wording, eligibility rules, storage arrangements and withdrawal process must be approved by the university ethics committee before this portal is used for recruitment.</p></div>
+        <div class="detail"><span class="detail-icon">◷</span><div><strong>What you will do</strong><small>Read the consent information, answer a few demographic questions and provide one video of approximately five minutes.</small></div></div>
+        <div class="detail"><span class="detail-icon">▤</span><div><strong>Who can participate</strong><small>Ghanaian adults aged 18 years or older.</small></div></div>
+        <div class="detail"><span class="detail-icon">◉</span><div><strong>Information requested</strong><small>Sex at birth, Akan / Non-Akan category and a video recording.</small></div></div>
+      </aside>
+
+      <section class="form-card consent-card" aria-labelledby="consent-title">
+        <div class="form-heading">
+          <div><div class="eyebrow">STEP 1 · PLEASE READ</div><h2 id="consent-title">Consent to Participate in Research Study</h2></div>
+          <span class="step-chip">CONSENT</span>
+        </div>
+        <h3 class="study-title">Enhancing Deepfake Detection in Ghana: Addressing Facial Diversity for Culturally Responsive AI Models</h3>
+        <p class="consent-meta"><strong>Principal Researcher:</strong> Eric Amoah Dampson<br><strong>Faculty Advisor:</strong> M. Eduard Tudoreanu<br>University of Arkansas at Little Rock</p>
+        <div class="consent-toolbar">
+          <span>Read the full consent information below.</span>
+          <button type="button" class="print-btn" id="printConsent">Print / Save as PDF</button>
+        </div>
+
+        <article class="consent-document" id="consentDocument">
+          <section class="consent-section">
+            <h3>Important Information About This Study</h3>
+            <p><strong>Things you should know:</strong></p>
+            <ul>
+              <li>The purpose of this study is to improve technology that detects deepfake videos by using video recordings from Ghanaian adults.</li>
+              <li>To participate, you must be a Ghanaian adult who is 18 years of age or older.</li>
+              <li>If you choose to participate, you will be asked to record and submit a 5-minute video of your face and voice using a secure upload link provided by the researcher. Participation will take approximately 5-10 minutes.</li>
+              <li>Risks associated with this study are minimal but include the risk of loss of confidentiality, because your face and voice can identify you.</li>
+              <li>There is no direct benefit to you from participating. However, your participation may help improve deepfake detection technology and support the development of better AI tools for use in Ghana.</li>
+              <li>Taking part in this research study is voluntary. You do not have to participate, and you may withdraw at any time.</li>
+            </ul>
+            <p>More detailed information is provided in the remainder of this form. Please read the entire form carefully and ask any questions before deciding whether to participate.</p>
+          </section>
+
+          <section class="consent-section">
+            <h3>Introduction</h3>
+            <p>You are invited to participate in a research project. In this study, we are asking you to provide a short 5-minute video that includes your face and voice to the research team. We will use this recording to help us study and improve tools that can detect deepfakes (fake or manipulated audio, image, or video content). This study is being conducted by Eric Amoah Dampson, University of Arkansas at Little Rock, Computer and Information Sciences. The faculty advisor is M. Eduard Tudoreanu, University of Arkansas at Little Rock, Information Science. To be eligible to participate you must be a Ghanaian adult (18 years of age or older). This consent form will help you choose whether to participate in the study. Feel free to ask if anything is not clear in this consent form.</p>
+          </section>
+
+          <section class="consent-section">
+            <h3>What is the study about and why are we doing it?</h3>
+            <p>Deepfakes are fake audio, images, or videos created using artificial intelligence (AI). They can make it look or sound like someone said or did something they never actually did. Because deepfakes can be used to spread false information, commit fraud, or harm people, they are a growing threat worldwide. These risks are especially important in Ghana, where many people may not yet be familiar with deepfakes. Another challenge is that most current deepfake-detection tools may not work as well for people in Ghana because they were developed using data from other populations. This means the tools may not work as well for Ghanaian communities.</p>
+            <p>To build better detection tools, we need examples of real videos and voices from people in Ghana, as deepfake-detection technology works by comparing suspicious videos to patterns found in genuine recordings. If we do not include real examples from Ghanaian individuals—reflecting local languages, accents, skin tones, and facial features—the detection systems may not work as well in Ghana.</p>
+            <p>The purpose of this study is to improve deepfake-detection technology, so it works better for people in Ghana. We want to create tools that can accurately identify fake media across Ghana’s different languages, accents, and facial features. By studying real videos, we can train systems to recognize what authentic content should look like and, in turn, detect manipulated content more effectively. Our goal is to help protect individuals and communities from false information, impersonation, and other harms caused by deepfakes.</p>
+          </section>
+
+          <section class="consent-section">
+            <h3>What is involved in the study?</h3>
+            <p>Participation in this study is completely voluntary. If you choose to take part, you will first be asked to select your ethnic group (if you are Akan or non-Akan) and sex (at birth). Then you will be asked to provide a short video recording (approximately 5 minutes) of your face and voice. The topic of the recording is up to you; however, you should not disclose private, sensitive, or inappropriate information during the recording. To help ensure consistent video quality, we will provide recording guidelines, such as recording in a well-lit area, making sure your face can be seen clearly, using a plain background when possible, reducing background noise, and avoiding wearing anything that covers your face, such as hats or sunglasses.</p>
+            <p>After you have completed the recording, you will upload the video through a secure link provided by the researcher. Once your video has been submitted, your participation in the study is complete, unless you later choose to withdraw your data as described below.</p>
+            <p>Your video recording will be used to support the development and evaluation of technology designed to detect deepfake videos. Your video recording may be used to create AI-generated or manipulated versions of the original recording for the purpose of developing and evaluating deepfake-detection technology. These generated videos will be used only for approved research purposes and may also be made available to approved researchers for future deepfake-detection research, including the training and evaluation of AI models.</p>
+          </section>
+
+          <section class="consent-section">
+            <h3>Risks</h3>
+            <p>The main risks to you would arise if the video you provided were somehow seen, shared, or copied by someone outside the research team. In that situation, potential harms could include being recognized from your face or voice, harm to your reputation if someone misunderstands the recording, and privacy concerns if personal details appear in the background.</p>
+            <p>For future research and data sharing, facial images, processed video clips, and AI-generated samples derived from your recordings may be shared with approved researchers. Although your name, contact information, and original video and audio recordings will not be shared, there remains a risk of recognition or unauthorized use of your facial images. To minimize these risks, access will be restricted to approved researchers who agree to conditions governing the use and protection of the data, including restrictions on unauthorized sharing, impersonation, attempts to identify participants, and use for purposes unrelated to deepfake-detection research.</p>
+            <p>Some of the safeguards the research team will use include securely storing your videos on secure university systems that have restricted access and protecting all files with encryption while they are being transferred and while they are stored. Your original video recordings will be kept for three years and then securely destroyed.</p>
+          </section>
+
+          <section class="consent-section">
+            <h3>Benefits</h3>
+            <p>You will not receive any direct benefits from taking part in this study. However, your participation may help support the development of improved deepfake-detection tools that can better protect people and communities from misinformation, impersonation, and other harms caused by fake or altered videos. By allowing us and/or other researchers to use your video, you are contributing to research that may improve digital safety and media trust.</p>
+          </section>
+
+          <section class="consent-section">
+            <h3>Confidentiality and Data Security</h3>
+            <p>The Freedom of Information Act in Arkansas allows for records of any research affiliated with this institution to be requested by anyone in Arkansas. We will make every effort to keep information about you confidential (not anonymous), to the extent allowed by law and University policy. Data will be stored in a secure manner using encrypted, access-controlled institutional cloud storage for a minimum of three years following completion of the study. Access to original recordings and personal information (i.e., name, contact) will be restricted to members of the research team. Participants will be assigned unique study ID numbers. Names and contact information collected for study administration will be stored separately from the video recordings and research data. The file linking participant names to participant study ID numbers will be stored separately and accessed only by the researcher. Video recordings and study data will be stored electronically on password-protected systems and encrypted institutional storage. Data will be used only for the purposes of this research study, and future deepfake-detection research.</p>
+            <p>The results of this study will be shared in academic papers, conference presentations, and the researcher’s dissertation. Your name and any other information that could identify you will never be included. Results will only be shared as group summaries, not as individual responses. Your original video recordings will never be published, presented, or shared with anyone outside the research team. Facial images, processed video clips, and AI-generated samples derived from your recordings may be made available to approved researchers for future deepfake-detection research who agree to conditions governing the use and protection of the data to minimize risk. The shared dataset will not include your name, contact information, or original video and audio recordings.</p>
+            <p>After the required retention period of at least three years, identifying information and original video will be securely deleted in accordance with institutional data management requirements. Although reasonable steps will be taken to protect confidentiality, data transmitted over the internet carries some risk. Your confidentiality will be maintained to the extent permitted by the technology used. We cannot guarantee against interception of data sent electronically by third parties.</p>
+            <p>Please note that email communication is neither private nor secure. Though I am taking precautions to protect your privacy, you should be aware that information sent through e-mail could be read by a third party. Access to identifiable study data, including original video recordings, names, and contact information, will be restricted to the researcher conducting the study. The faculty supervisor will not have routine access to identifiable participant data and will review only aggregated or de-identified findings, unless access is required by university policy or for research oversight purposes.</p>
+            <p>It is unlikely, but possible, that others (UA Little Rock, funding sponsor, or state or federal officials) may require us to share the information you give us from the study to ensure that the research was conducted safely and appropriately. We will only share your information if law or policy requires us to do so.</p>
+          </section>
+
+          <section class="consent-section">
+            <h3>Audio/Video Recording</h3>
+            <p>As part of this study, participants will be asked to provide a video recording of their face and voice. These recordings are necessary because the study aims to improve technology that detects deepfake videos. The recordings will be used to help develop and test deepfake-detection models that better represent the diversity of facial features and appearances found in Ghana.</p>
+            <p>Your original video recordings will be stored securely in encrypted, access-controlled institutional cloud storage and will be accessible only to the researcher. The original recordings and personal information will be retained for a minimum of three years following completion of the study, after which they will be securely deleted in accordance with institutional data management requirements.</p>
+          </section>
+
+          <section class="consent-section">
+            <h3>Compensation</h3>
+            <p>You will not receive any payment, gift, course credit, or other compensation for participating in this study.</p>
+          </section>
+
+          <section class="consent-section">
+            <h3>Your Rights as a Participant</h3>
+            <p>Please take whatever time you need to ask the researcher questions about the study. You are free to stop participation at any time without any penalty. Taking part in this study is completely voluntary. You may choose not to participate without penalty or loss of any benefits to which you are otherwise entitled. Your decision to participate, not participate, or withdraw from the study will not affect your relationship with the researcher, University of Arkansas at Little Rock, or the University of Cape Coast.</p>
+            <p>Participation in this study is completely voluntary. You may decide not to participate at all, or you may withdraw your participation at any time before submitting your video recording, without penalty or loss of benefits to which you are otherwise entitled. If you submit a video recording and later decide to withdraw, you may contact the researcher and request that your video recording and related study data be removed from the study. The researcher will make reasonable efforts to locate and delete your data from the research records; however, once your video has been used to train an AI tool, it may not be possible to remove the influence of your data from the trained model, even if the original video file is deleted. Data that have already been included in completed analyses, publications, presentations, or other research outputs may not be removable.</p>
+          </section>
+
+          <section class="consent-section">
+            <h3>IRB Approval and Contacts for Questions or Problems</h3>
+            <p>This study has been reviewed and approved by UA Little Rock's Institutional Review Board (IRB). The IRB has determined that this study meets the ethical obligations required by federal law and University policies. If you have questions or concerns regarding this study, please contact the Principal Investigator, Eric Amoah Dampson at <a href="mailto:eadampson@ualr.edu">eadampson@ualr.edu</a> or M. Eduard Tudoreanu at <a href="mailto:metudoreanu@ualr.edu">metudoreanu@ualr.edu</a>. If you have any questions regarding your rights as a research participant, please contact the Office of Research Compliance at 501-916-6209 or <a href="mailto:irb@ualr.edu">irb@ualr.edu</a>.</p>
+          </section>
+
+          <section class="consent-section final-consent">
+            <h3>Consent of Participant</h3>
+            <p>By selecting “I Agree and Continue” below, you confirm all of the following as one overall consent decision:</p>
+            <ul>
+              <li>I affirm that I am 18 years old or older.</li>
+              <li>I have read, understood, and agree to participate.</li>
+              <li>I consent to provide a face and voice recording.</li>
+              <li>I consent to having AI-generated or manipulated versions of my original recording for research purposes.</li>
+              <li>I consent to my extracted facial images, and AI-generated or manipulated samples being retained and shared with approved researchers for future deepfake-detection research, including the development, training, and evaluation of AI models.</li>
+            </ul>
+            <p>Please keep a copy of this consent information for your records. You may use the Print / Save as PDF option above.</p>
+          </section>
+        </article>
+
+        <div class="consent-actions">
+          <button class="submit-btn" type="button" id="agreeButton">I Agree and Continue <span>→</span></button>
+          <button class="decline-btn" type="button" id="declineButton">I Do Not Agree</button>
+          <p class="form-foot">Your decision is voluntary. Choosing not to participate will not result in any penalty.</p>
+          <div class="form-message" id="consentMessage" role="status" aria-live="polite"></div>
+        </div>
+      </section>
+    </section>
+
+    <section class="layout participant-layout" id="participantStage" hidden>
+      <aside class="study-card">
+        <div class="card-icon">✓</div>
+        <h2>Thank you for agreeing to participate</h2>
+        <p class="muted">Complete the participant information and select your video. This preview does not send or store your information.</p>
+        <div class="rule"></div>
+        <div class="detail"><span class="detail-icon">01</span><div><strong>Participant information</strong><small>Confirm eligibility and provide the requested demographic information.</small></div></div>
+        <div class="detail"><span class="detail-icon">02</span><div><strong>Video recording</strong><small>Choose one video recording of approximately five minutes.</small></div></div>
       </aside>
 
       <section class="form-card" aria-labelledby="form-title">
         <div class="form-heading">
-          <div><div class="eyebrow">PARTICIPANT FORM</div><h2 id="form-title">Video submission</h2></div>
-          <span class="step-chip">STEP 1 OF 2</span>
+          <div><div class="eyebrow">STEP 2 · PARTICIPANT FORM</div><h2 id="form-title">Participant information and video</h2></div>
+          <span class="step-chip">AFTER CONSENT</span>
         </div>
-        <div class="progress"><span></span></div>
-        <div class="preview-note">All fields below are sample interface elements. Nothing entered here is sent or saved.</div>
-
+        <div class="progress"><span class="progress-full"></span></div>
+        <div class="preview-note">Preview only. No information or video is transmitted or saved.</div>
         <form id="demoForm">
           <fieldset>
             <legend>01 <span>Eligibility</span></legend>
-            <label class="check-line"><input type="checkbox" id="adult"> <span>I confirm that I am 18 years of age or older.</span></label>
+            <p class="field-help eligibility-copy">This study is for Ghanaian adults aged 18 years or older.</p>
+            <label class="check-line"><input type="checkbox" id="adult"> <span>I confirm that I am a Ghanaian adult and am 18 years of age or older.</span></label>
           </fieldset>
-
           <fieldset>
             <legend>02 <span>Participant details</span></legend>
             <div class="field-grid">
-              <label class="field"><span>Gender</span><select id="gender"><option value="">Select gender</option><option>Female</option><option>Male</option></select></label>
+              <label class="field"><span>Sex at birth</span><select id="sex"><option value="">Select an option</option><option>Female</option><option>Male</option></select></label>
               <label class="field"><span>Ethnic group</span><select id="ethnicity"><option value="">Select category</option><option>Akan</option><option>Non-Akan</option></select></label>
             </div>
-            <p class="field-help">No name, date of birth or age-group field is shown in this concept.</p>
           </fieldset>
-
           <fieldset>
             <legend>03 <span>Video file</span></legend>
+            <p class="video-guidance">Please select one video recording of approximately five minutes. Record in a well-lit area, keep your face clearly visible, use a plain background where possible, reduce background noise, and do not wear anything that covers your face, such as a hat or sunglasses. Do not disclose private, sensitive, or inappropriate information in your recording.</p>
             <label class="upload-box" for="videoFile" id="uploadBox">
               <span class="upload-icon">↑</span>
               <strong>Choose a video file</strong>
@@ -75,17 +194,6 @@
             <input class="visually-hidden" type="file" id="videoFile" accept="video/mp4,video/quicktime,video/webm,.m4v">
             <p class="field-help" id="fileStatus">No file selected. File selection is local to this browser preview and will not upload.</p>
           </fieldset>
-
-          <fieldset>
-            <legend>04 <span>Consent acknowledgement</span></legend>
-            <div class="consent-box">
-              <strong>Study consent information</strong>
-              <p>Approved consent information will appear here. Participants should be able to read the complete consent document before deciding whether to proceed.</p>
-              <label class="check-line"><input type="checkbox" id="consent"> <span>I have read the approved consent information and agree to participate.</span></label>
-              <small class="placeholder">Placeholder wording — not an approved consent form.</small>
-            </div>
-          </fieldset>
-
           <button class="submit-btn" type="submit">Preview submission <span>→</span></button>
           <p class="form-foot">This demonstration does not transmit, store or process any information.</p>
           <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
@@ -93,12 +201,19 @@
       </section>
     </section>
 
+    <section class="declined-panel" id="declinedPanel" hidden>
+      <div class="success-mark">—</div>
+      <div class="eyebrow">PARTICIPATION NOT STARTED</div>
+      <h2>Thank you for reviewing the study information.</h2>
+      <p>You selected “I Do Not Agree.” You will not be asked to provide participant information or a video.</p>
+    </section>
+
     <section class="after-submit" id="successPanel" hidden>
       <div class="success-mark">✓</div>
       <div class="eyebrow">DEMO COMPLETE</div>
       <h2>Thank you for reviewing the portal.</h2>
-      <p>This is a simulated confirmation screen. The sample participant reference below is illustrative only and has not been registered.</p>
-      <div class="sample-id"><small>SAMPLE PARTICIPANT REFERENCE</small><strong>P001 · DEMO ONLY</strong></div>
+      <p>This is a simulated confirmation screen. No participant information or video has been submitted or registered.</p>
+      <div class="sample-id"><small>SAMPLE PARTICIPANT REFERENCE</small><strong>DEMO ONLY</strong></div>
       <button class="text-button" id="backButton" type="button">← Back to the form</button>
     </section>
   </main>
