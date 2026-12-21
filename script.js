@@ -45,7 +45,7 @@ form.addEventListener("submit", (event) => {
     [document.getElementById("adult").checked, "Please confirm that you are a Ghanaian adult aged 18 or older."],
     [document.getElementById("sex").value, "Please select your sex at birth."],
     [document.getElementById("ethnicity").value, "Please select your ethnic group category."],
-    [fileInput.files && fileInput.files.length > 0, "Please select a sample video file to preview the submission."]
+    [fileInput.files && fileInput.files.length > 0, "Please select your video file."]
   ];
   const missing = checks.find(item => !item[0]);
   if (missing) {
