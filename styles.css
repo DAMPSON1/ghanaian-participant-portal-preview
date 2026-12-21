@@ -142,3 +142,117 @@
   .consent-meta p,.consent-meta strong,.consent-meta .researcher-name{font-size:19px}
   .consent-meta .university-name{font-size:18px}
 }
+
+
+/* Participant information page: simpler single-column layout and larger readable text */
+.participant-layout{
+  grid-template-columns:minmax(0,860px);
+  justify-content:center;
+  max-width:916px;
+  margin:0 auto 72px;
+}
+.participant-layout .form-card{
+  padding:36px 42px;
+}
+.participant-layout .form-heading h2{
+  font-size:30px;
+  line-height:1.3;
+}
+.participant-layout .eyebrow{
+  font-size:12px;
+  letter-spacing:1.3px;
+}
+.participant-layout .step-chip{
+  font-size:11px;
+}
+.participant-layout .preview-note{
+  font-size:14px;
+  line-height:1.6;
+  padding:13px 15px;
+}
+.participant-layout fieldset{
+  padding:23px 0 21px;
+}
+.participant-layout legend{
+  font-size:13px;
+  padding-bottom:14px;
+}
+.participant-layout legend span{
+  font-size:17px;
+}
+.participant-layout .eligibility-copy,
+.participant-layout .video-guidance{
+  font-size:15px;
+  line-height:1.7;
+}
+.participant-layout .check-line{
+  font-size:16px;
+  line-height:1.6;
+  gap:12px;
+}
+.participant-layout .check-line input{
+  width:18px;
+  height:18px;
+  flex-basis:18px;
+}
+.participant-layout .field>span{
+  font-size:15px;
+  margin-bottom:8px;
+}
+.participant-layout .field select{
+  height:48px;
+  font-size:15px;
+}
+.participant-layout .upload-box{
+  padding:24px 16px;
+}
+.participant-layout .upload-box strong{
+  font-size:16px;
+}
+.participant-layout .upload-box small{
+  font-size:13px;
+}
+.participant-layout .browse{
+  font-size:13px;
+  padding:7px 14px;
+}
+.participant-layout .field-help{
+  font-size:13px;
+  line-height:1.6;
+}
+.participant-layout .submit-btn{
+  height:52px;
+  font-size:16px;
+}
+.participant-layout .form-foot{
+  font-size:12px;
+  line-height:1.6;
+}
+.participant-layout .form-message{
+  font-size:14px;
+}
+@media(max-width:760px){
+  .participant-layout{
+    max-width:none;
+    margin:0 auto 45px;
+    padding:0 16px;
+  }
+  .participant-layout .form-card{
+    padding:25px 20px;
+  }
+  .participant-layout .form-heading h2{
+    font-size:25px;
+  }
+  .participant-layout .step-chip{
+    font-size:10px;
+  }
+  .participant-layout .field-grid{
+    grid-template-columns:1fr;
+    gap:16px;
+  }
+  .participant-layout .check-line,
+  .participant-layout .eligibility-copy,
+  .participant-layout .video-guidance{
+    font-size:15px;
+  }
+}
