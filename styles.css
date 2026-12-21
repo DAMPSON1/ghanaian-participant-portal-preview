@@ -100,3 +100,45 @@
   .consent-section li{font-size:11pt;line-height:1.55}
   .consent-section h3{font-size:13pt}
 }
+
+
+/* Requested consent-page typography hierarchy */
+.consent-card .form-heading h2{
+  font-size:38px;
+  line-height:1.2;
+  font-weight:800;
+}
+.consent-card .study-title{
+  font-size:26px;
+  line-height:1.4;
+  font-weight:800;
+  color:#123d36;
+  margin:20px 0 14px;
+}
+.consent-meta{
+  color:#36443e;
+  margin:0 0 20px;
+}
+.consent-meta p{
+  margin:5px 0;
+  font-size:19px;
+  line-height:1.55;
+  color:#36443e;
+}
+.consent-meta strong,
+.consent-meta .researcher-name{
+  font-size:19px;
+  font-weight:700;
+  color:#263a32;
+}
+.consent-meta .university-name{
+  font-size:18px;
+  color:#4b5752;
+  font-weight:500;
+}
+@media(max-width:760px){
+  .consent-card .form-heading h2{font-size:38px}
+  .consent-card .study-title{font-size:26px}
+  .consent-meta p,.consent-meta strong,.consent-meta .researcher-name{font-size:19px}
+  .consent-meta .university-name{font-size:18px}
+}
