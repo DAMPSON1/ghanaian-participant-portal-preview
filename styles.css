@@ -256,3 +256,42 @@
     font-size:15px;
   }
 }
+
+
+/* Improve visibility of the preview banner and consent decision buttons */
+.preview-banner{
+  font-size:15px;
+  line-height:1.5;
+  gap:12px;
+  padding:12px 18px;
+}
+.preview-banner strong{
+  font-size:12px;
+  letter-spacing:1px;
+}
+.pulse{width:9px;height:9px;flex:0 0 9px}
+.consent-actions .submit-btn{
+  min-height:58px;
+  height:auto;
+  padding:14px 18px;
+  font-size:17px;
+  line-height:1.4;
+}
+.consent-actions .decline-btn{
+  min-height:54px;
+  height:auto;
+  padding:12px 18px;
+  font-size:16px;
+  line-height:1.4;
+}
+@media(max-width:760px){
+  .preview-banner{
+    font-size:13px;
+    line-height:1.45;
+    padding:11px 12px;
+    gap:8px;
+  }
+  .preview-banner strong{font-size:11px}
+  .consent-actions .submit-btn{font-size:16px;min-height:56px}
+  .consent-actions .decline-btn{font-size:16px;min-height:52px}
+}
