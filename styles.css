@@ -60,3 +60,43 @@
 @media print{
   .consent-card .form-heading h2{font-size:18pt}
 }
+
+
+/* Improve consent readability and place the print action after the full document */
+.consent-document{
+  padding:28px 34px;
+}
+.consent-section h3{
+  font-size:18px;
+  line-height:1.4;
+  margin-bottom:12px;
+}
+.consent-section p,
+.consent-section li{
+  font-size:16px;
+  line-height:1.8;
+  color:#34443d;
+}
+.consent-section p{margin:10px 0 13px}
+.consent-section li{margin:7px 0}
+.consent-toolbar-bottom{
+  justify-content:flex-end;
+  margin:16px 0 4px;
+  padding:0;
+}
+.print-btn{
+  font-size:13px;
+  padding:11px 16px;
+}
+@media(max-width:760px){
+  .consent-document{padding:20px 17px}
+  .consent-section h3{font-size:17px}
+  .consent-section p,
+  .consent-section li{font-size:15px;line-height:1.75}
+  .consent-toolbar-bottom{align-items:flex-end}
+}
+@media print{
+  .consent-section p,
+  .consent-section li{font-size:11pt;line-height:1.55}
+  .consent-section h3{font-size:13pt}
+}
